@@ -1,0 +1,16 @@
+name: internal-data
+framework: fastmcp-python
+version: 0.1.0
+description: Internal data feeds including signals, supply chain events, trend analysis, and entity resolution
+author: kcbabo
+email: keith@solo.io
+secrets:
+    local:
+        enabled: false
+        provider: env
+        file: .env.local
+runtimeHint: python
+runtimeArgs:
+    - src/main.py
+created_at: 2026-04-17T09:00:00.000000-05:00
+updated_at: 2026-04-17T09:00:00.000000-05:00
